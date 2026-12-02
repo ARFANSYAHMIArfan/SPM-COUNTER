@@ -1,0 +1,6 @@
+{
+  "name": "Adam Rayyan · SPM 2026 Exam Counter",
+  "description": "Personal SPM 2026 exam countdown, Muslim student prayers, study notes workspace, and Google Tasks planner for Adam Rayyan (5 Theta).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
